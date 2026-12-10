@@ -48,7 +48,7 @@
     "test:e2e": "playwright test"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1"
+    "@playwright/test": "1.65.2"
   },
   "sizeBudget": 295000
 }
